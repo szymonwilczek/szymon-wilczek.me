@@ -51,6 +51,7 @@ Each theme gets four pictures:
 - [[#au-perseida-day][au-perseida-day]]: The dawn after a meteor night: a cool pearl sky, comments fading like the last stars, Venus as the cursor.
 - [[#au-yerba-day][au-yerba-day]]: A yerba mate gourd in daylight: dried-leaf paper, fresh leaf keywords, a gourd type and cinnamon bark properties.
 - [[#au-pluvia-day][au-pluvia-day]]: A rainy day at home: an overcast grey canvas, ink text, slate types, a blue umbrella for functions and wet brick strings.
+- [[#au-bruma-day][au-bruma-day]]: A snowy winter day under an overcast sky: snow-grey paper, a snowman with a carrot nose, cocoa and rowan berries as the warm accents.
 
 *[[#dark-themes][Dark themes]]*
 
@@ -64,6 +65,7 @@ Best viewed on a dark page :)
 - [[#au-perseida-night][au-perseida-night]]: An August meteor night: a black sky, syntax in the colours of real stars and nebulae, a blue-white star as the cursor.
 - [[#au-yerba-night][au-yerba-night]]: The same gourd at night: a dark olive canvas, foam-coloured text, orange peel types and rosehip numbers.
 - [[#au-pluvia-night][au-pluvia-night]]: The same rain at night, seen through the window: a black canvas, plain grey text, wet stone keywords and light reflected in the wet.
+- [[#au-bruma-night][au-bruma-night]]: The same snow by moonlight: a deep navy night, the day objects seen in the dark, a sodium street lamp as the cursor.
 - [[#au-mysterium][au-mysterium]]: A Halloween night and an old painted van parked outside a haunted mansion: a near-black canvas, faded teal keywords, a dry yellow-green and burnt orange, with a muted purple over the region.
 
 * Light themes
@@ -223,6 +225,22 @@ Best viewed on a dark page :)
 
 #+attr_html: :alt au-pluvia-day theme Org sample :loading lazy
 [[/assets/au-themes/au-pluvia-day-org.png][file:/assets/au-themes/thumbs/au-pluvia-day-org-600.webp]]
+** au-bruma-day
+:PROPERTIES:
+:CUSTOM_ID: au-bruma-day
+:END:
+
+#+attr_html: :alt au-bruma-day theme code sample :loading lazy
+[[/assets/au-themes/au-bruma-day.png][file:/assets/au-themes/thumbs/au-bruma-day-600.webp]]
+
+#+attr_html: :alt au-bruma-day theme Magit sample :loading lazy
+[[/assets/au-themes/au-bruma-day-git.png][file:/assets/au-themes/thumbs/au-bruma-day-git-600.webp]]
+
+#+attr_html: :alt au-bruma-day theme Dired and completion sample :loading lazy
+[[/assets/au-themes/au-bruma-day-dired.png][file:/assets/au-themes/thumbs/au-bruma-day-dired-600.webp]]
+
+#+attr_html: :alt au-bruma-day theme Org sample :loading lazy
+[[/assets/au-themes/au-bruma-day-org.png][file:/assets/au-themes/thumbs/au-bruma-day-org-600.webp]]
 
 * Dark themes
 :PROPERTIES:
@@ -364,6 +382,22 @@ Best viewed on a dark page :)
 
 #+attr_html: :alt au-pluvia-night theme Org sample :loading lazy
 [[/assets/au-themes/au-pluvia-night-org.png][file:/assets/au-themes/thumbs/au-pluvia-night-org-600.webp]]
+** au-bruma-night
+:PROPERTIES:
+:CUSTOM_ID: au-bruma-night
+:END:
+
+#+attr_html: :alt au-bruma-night theme code sample :loading lazy
+[[/assets/au-themes/au-bruma-night.png][file:/assets/au-themes/thumbs/au-bruma-night-600.webp]]
+
+#+attr_html: :alt au-bruma-night theme Magit sample :loading lazy
+[[/assets/au-themes/au-bruma-night-git.png][file:/assets/au-themes/thumbs/au-bruma-night-git-600.webp]]
+
+#+attr_html: :alt au-bruma-night theme Dired and completion sample :loading lazy
+[[/assets/au-themes/au-bruma-night-dired.png][file:/assets/au-themes/thumbs/au-bruma-night-dired-600.webp]]
+
+#+attr_html: :alt au-bruma-night theme Org sample :loading lazy
+[[/assets/au-themes/au-bruma-night-org.png][file:/assets/au-themes/thumbs/au-bruma-night-org-600.webp]]
 
 ** au-mysterium
 :PROPERTIES:
