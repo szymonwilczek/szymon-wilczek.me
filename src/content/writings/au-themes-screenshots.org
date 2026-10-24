@@ -66,6 +66,7 @@ Best viewed on a dark page :)
 - [[#au-yerba-night][au-yerba-night]]: The same gourd at night: a dark olive canvas, foam-coloured text, orange peel types and rosehip numbers.
 - [[#au-pluvia-night][au-pluvia-night]]: The same rain at night, seen through the window: a black canvas, plain grey text, wet stone keywords and light reflected in the wet.
 - [[#au-bruma-night][au-bruma-night]]: The same snow by moonlight: a deep navy night, the day objects seen in the dark, a sodium street lamp as the cursor.
+- [[#au-bruma-eve][au-bruma-eve]]: Christmas Eve in the same snow: a navy sky after dusk, spruce keywords, a red glass bauble type, cocoa constants and the first star as the cursor.
 - [[#au-mysterium][au-mysterium]]: A Halloween night and an old painted van parked outside a haunted mansion: a near-black canvas, faded teal keywords, a dry yellow-green and burnt orange, with a muted purple over the region.
 
 * Light themes
@@ -349,6 +350,40 @@ Best viewed on a dark page :)
 #+attr_html: :alt au-perseida-night theme Org sample :loading lazy
 [[/assets/au-themes/au-perseida-night-org.png][file:/assets/au-themes/thumbs/au-perseida-night-org-600.webp]]
 
+** au-bruma-night
+:PROPERTIES:
+:CUSTOM_ID: au-bruma-night
+:END:
+
+#+attr_html: :alt au-bruma-night theme code sample :loading lazy
+[[/assets/au-themes/au-bruma-night.png][file:/assets/au-themes/thumbs/au-bruma-night-600.webp]]
+
+#+attr_html: :alt au-bruma-night theme Magit sample :loading lazy
+[[/assets/au-themes/au-bruma-night-git.png][file:/assets/au-themes/thumbs/au-bruma-night-git-600.webp]]
+
+#+attr_html: :alt au-bruma-night theme Dired and completion sample :loading lazy
+[[/assets/au-themes/au-bruma-night-dired.png][file:/assets/au-themes/thumbs/au-bruma-night-dired-600.webp]]
+
+#+attr_html: :alt au-bruma-night theme Org sample :loading lazy
+[[/assets/au-themes/au-bruma-night-org.png][file:/assets/au-themes/thumbs/au-bruma-night-org-600.webp]]
+
+** au-bruma-eve
+:PROPERTIES:
+:CUSTOM_ID: au-bruma-eve
+:END:
+
+#+attr_html: :alt au-bruma-eve theme code sample :loading lazy
+[[/assets/au-themes/au-bruma-eve.png][file:/assets/au-themes/thumbs/au-bruma-eve-600.webp]]
+
+#+attr_html: :alt au-bruma-eve theme Magit sample :loading lazy
+[[/assets/au-themes/au-bruma-eve-git.png][file:/assets/au-themes/thumbs/au-bruma-eve-git-600.webp]]
+
+#+attr_html: :alt au-bruma-eve theme Dired and completion sample :loading lazy
+[[/assets/au-themes/au-bruma-eve-dired.png][file:/assets/au-themes/thumbs/au-bruma-eve-dired-600.webp]]
+
+#+attr_html: :alt au-bruma-eve theme Org sample :loading lazy
+[[/assets/au-themes/au-bruma-eve-org.png][file:/assets/au-themes/thumbs/au-bruma-eve-org-600.webp]]
+
 ** au-yerba-night
 :PROPERTIES:
 :CUSTOM_ID: au-yerba-night
@@ -382,23 +417,6 @@ Best viewed on a dark page :)
 
 #+attr_html: :alt au-pluvia-night theme Org sample :loading lazy
 [[/assets/au-themes/au-pluvia-night-org.png][file:/assets/au-themes/thumbs/au-pluvia-night-org-600.webp]]
-** au-bruma-night
-:PROPERTIES:
-:CUSTOM_ID: au-bruma-night
-:END:
-
-#+attr_html: :alt au-bruma-night theme code sample :loading lazy
-[[/assets/au-themes/au-bruma-night.png][file:/assets/au-themes/thumbs/au-bruma-night-600.webp]]
-
-#+attr_html: :alt au-bruma-night theme Magit sample :loading lazy
-[[/assets/au-themes/au-bruma-night-git.png][file:/assets/au-themes/thumbs/au-bruma-night-git-600.webp]]
-
-#+attr_html: :alt au-bruma-night theme Dired and completion sample :loading lazy
-[[/assets/au-themes/au-bruma-night-dired.png][file:/assets/au-themes/thumbs/au-bruma-night-dired-600.webp]]
-
-#+attr_html: :alt au-bruma-night theme Org sample :loading lazy
-[[/assets/au-themes/au-bruma-night-org.png][file:/assets/au-themes/thumbs/au-bruma-night-org-600.webp]]
-
 ** au-mysterium
 :PROPERTIES:
 :CUSTOM_ID: au-mysterium
