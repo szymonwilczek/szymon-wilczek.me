@@ -34,7 +34,7 @@
     "rehype-stringify": "^10.0.1",
     "satori": "^0.67.0",
     "sharp": "^0.35.6",
-    "shiki": "^4.6.1",
+    "shiki": "^4.8.2",
     "temml": "^0.14.1",
     "unified": "^11.0.5",
     "uniorg-parse": "^3.2.2",
